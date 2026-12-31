@@ -15,6 +15,12 @@
 <img src="assets/stack/tools.svg" width="416" alt="Tools: Git, GitHub, Vercel, Netlify"/>
 </p>
 
+<h3 align="center"><img src="assets/stack/title-hackathons.svg" alt="Hackathons"/></h3>
+
+<p align="center">
+<img src="assets/hackathons/avishkar.svg" align="top" alt="Avishkar 2026: 4th place, among the top five winners"><a href="https://dishaara.vercel.app/"><img src="assets/hackathons/smart-india-hackathon.svg" align="top" alt="Smart India Hackathon 2026: cleared the first round and reached the second, with Dishaara"></a><a href="https://briefready-blackorder.vercel.app/"><img src="assets/hackathons/hackthefuture-buildx.svg" align="top" alt="HackTheFuture BuildX: in the second round with BriefReady, awaiting round three results"></a>
+</p>
+
 <h3 align="center"><img src="assets/stack/title-projects.svg" alt="Projects"/></h3>
 
 <p align="center">
