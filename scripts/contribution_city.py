@@ -1,6 +1,8 @@
-"""Draws the contribution city (assets/stats/city.svg and city-m.svg) from live GitHub data.
+"""Draws the contribution city and the spaceship game (city, city-m, game, game-m .svg) from live GitHub data.
 Usage: python scripts/contribution_city.py USER OUT_DIR   (GITHUB_TOKEN is optional but gives exact numbers)"""
 import datetime as dt, html, json, os, random, re, sys, urllib.parse, urllib.request
+
+from contribution_game import game
 
 USER, OUT = sys.argv[1:3]
 TOKEN = os.environ.get('GITHUB_TOKEN')
@@ -175,4 +177,7 @@ os.makedirs(OUT, exist_ok=True)
 for name, phone in (('city', False), ('city-m', True)):
     with open(f'{OUT}/{name}.svg', 'w', encoding='utf-8', newline='\n') as fh:
         fh.write(draw(days, stats, phone))
+    art, info = game(days, phone); print(name.replace('city', 'game'), info)
+    with open(f"{OUT}/{name.replace('city', 'game')}.svg", 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write(art)
 print(len(days), 'days', stats, 'streaks', streaks(days))

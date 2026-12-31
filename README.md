@@ -36,3 +36,7 @@
 <p align="center">
 <picture><source media="(max-width: 600px)" srcset="assets/stats/city-m.svg"><img src="assets/stats/city.svg" alt="My contributions in the last year drawn as a city at night, one building per day, next to my GitHub stats"></picture>
 </p>
+
+<p align="center">
+<picture><source media="(max-width: 600px)" srcset="assets/stats/game-m.svg"><img src="assets/stats/game.svg" alt="Arcade game: a pixel spaceship shoots down my GitHub contribution blocks"></picture>
+</p>
