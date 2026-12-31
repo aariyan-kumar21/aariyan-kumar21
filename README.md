@@ -6,209 +6,148 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Pursuing+B.Tech+CSE;Aspiring+Software+Engineer;Java+Developer;Full+Stack+Developer;Building+Scalable+Software;Learning+Every+Day&font=Fira+Code&center=true&width=600&height=50&duration=3000&pause=800&color=C4B5FD&vCenter=true&size=24&weight=600" alt="Typing SVG" />
 </a>
 
-<br/>
-
 </div>
-
-<br/><br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
 </div>
-
-<br/>
 
 <h2 align="center">🜲 About Me</h2>
 
-<br/>
-
-
-
-<br/>
-
 <div align="center">
 
-I am a software engineer in the making, driven by a deep interest in building
-clean, scalable, and reliable systems. My work is rooted in strong fundamentals
-of problem solving, data structures, and algorithms, paired with a practical
-understanding of full stack development — from designing intuitive frontend
-experiences to architecting robust backend services. I care about writing code
-that is not just functional, but maintainable, efficient, and built to scale.
+I am a B.Tech CSE student who enjoys building clean, reliable software and
+understanding how it works under the hood. My focus is **backend and product
+engineering**, and I am deepening my skills in **Java, Data Structures &
+Algorithms, and the MERN Stack** by building real projects.
 
-<br/>
-
-My current focus lies in backend engineering and product engineering — understanding
-how real world applications are designed, structured, and shipped at scale. I enjoy
-translating complex problems into simple, elegant solutions, and I am continuously
-refining my engineering instincts through hands on projects, deliberate practice, and
-a genuine curiosity for how great software is built.
-
-<br/>
-
-I am currently deepening my expertise in **Java, Data Structures & Algorithms, and the
-MERN Stack**, while actively building projects that reflect real world engineering
-standards. I am open to **Software Engineering Internship** opportunities where I can
-contribute meaningfully, learn from experienced engineers, and grow as a builder of
-scalable software.
+**Open to Software Engineering Internship opportunities.**
 
 </div>
 
-<br/><br/>
-
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
 </div>
-
-<br/>
 
 <h2 align="center">🜲 Tech Stack</h2>
-
-<br/>
-
-<br/>
 
 <div align="center">
 
 <h4>LANGUAGES &amp; TOOLS</h4>
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=java" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=py" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mysql" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github" width="50"/>
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,py,js,ts,mysql,git,github&theme=dark" height="48" alt="Java, Python, JavaScript, TypeScript, MySQL, Git, GitHub"/>
 
 <h4>DEVELOPMENT</h4>
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=css" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=js" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=react" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=nodejs" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" width="50"/>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" width="50"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,tailwind&theme=dark" height="48" alt="HTML, CSS, React, Node.js, Express, MongoDB, Tailwind CSS"/>
 
 </div>
-
-<br/><br/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
 </div>
-
-<br/>
 
 <h2 align="center">🜲 Current Focus</h2>
 
-<br/>
-
-<br/>
-
 <div align="center">
 
-<table>
-  <thead>
-    <tr>
-      <th align="center">🜲</th>
-      <th align="left">Focus Area</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><b>Learning</b></td>
-      <td>
-        Java &nbsp;•&nbsp; DSA &nbsp;•&nbsp; MERN Stack
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Building</b></td>
-      <td>
-        Full Stack Applications &nbsp;•&nbsp; Portfolio Projects &nbsp;•&nbsp; Real World Projects
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Exploring</b></td>
-      <td>
-        Backend &nbsp;•&nbsp; REST APIs &nbsp;•&nbsp; Cloud &nbsp;•&nbsp; System Design
-      </td>
-    </tr>
-  </tbody>
-</table>
+| 🜲 | Focus Area |
+| :---: | :--- |
+| **Learning** | Java &nbsp;•&nbsp; DSA &nbsp;•&nbsp; MERN Stack |
+| **Building** | Full Stack Applications &nbsp;•&nbsp; Portfolio Projects &nbsp;•&nbsp; Real World Projects |
+| **Exploring** | Backend &nbsp;•&nbsp; REST APIs &nbsp;•&nbsp; Cloud &nbsp;•&nbsp; System Design |
 
 </div>
 
-<br/><br/>
-
 <div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
 </div>
-
-<br/>
 
 <h2 align="center">🜲 Featured Projects</h2>
 
-<br/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br/>
+<h3>Voyage</h3>
 
-<details>
-<summary><b>🔹 Voyage</b></summary>
+<p>A productivity dashboard where streaks and progress come from what you actually do, not what you type in.</p>
 
-<br/>
+<ul>
+<li>Tasks, habits, notes, focus timer and calendar in one place</li>
+<li>AI coach that builds goal roadmaps</li>
+<li>Secure accounts with cloud sync</li>
+</ul>
 
-**Overview**
-Forget another blank workspace you build yourself. Voyage is alive — your streak,
-progress charts, and AI-crafted goal roadmaps are driven by what you actually do,
-not what you remember to type in, turning daily consistency into a system you can
-see and trust.
+<p><img src="https://skillicons.dev/icons?i=js,html,css,nodejs,mongodb,vercel&theme=dark" height="32" alt="JavaScript, HTML, CSS, Node.js, MongoDB, Vercel"/></p>
 
-**Tech Stack**
-
-<img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" />
-
-**Highlights**
-
-- Live progress tracking with streaks and visual charts
-- AI-crafted goal roadmaps based on real activity, not manual logs
-- Designed to reflect what you actually do, reducing manual upkeep
-- Built as an always-on, self-updating workspace
-
-<br/>
-
-<p align="left">
-  <a href="https://github.com/aariyan-kumar21/Voyage">
-    <img src="https://img.shields.io/badge/View_Repository-2D1B4E?style=flat-square&labelColor=1A0B2E&color=2D1B4E" alt="Repository"/>
-  </a>
+<p>
+<a href="https://voyagetracker.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-6D28D9?style=flat-square" alt="Voyage live demo"/></a>
+<a href="https://github.com/aariyan-kumar21/Voyage"><img src="https://img.shields.io/badge/View_Repository-2D1B4E?style=flat-square" alt="Voyage repository"/></a>
 </p>
 
-</details>
+</td>
+<td width="50%" valign="top">
 
-<br/>
+<h3>RailScout</h3>
 
-<details>
-<summary><b>🔹 RailScout</b></summary>
+<p>A website that helps Indian Railways travelers find a confirmed seat when their train shows waitlisted (WL).</p>
 
-<br/>
+<ul>
+<li>Scans earlier stations on the same route</li>
+<li>Checks upcoming dates in a color-coded grid</li>
+<li>Express backend with caching for repeat searches</li>
+</ul>
 
-**Overview**
-A browser extension that helps travelers find a nearby station with a confirmed
-ticket, when their actual boarding station only shows a waitlisted (WL) seat —
-turning a common travel headache into a quick, actionable fix.
+<p><img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express,vercel&theme=dark" height="32" alt="JavaScript, HTML, CSS, Node.js, Express, Vercel"/></p>
 
-**Tech Stack**
-
-<img src="https://skillicons.dev/icons?i=js,nodejs,express,html,css,chrome,git,github&theme=dark" />
-
-**Highlights**
-
-- Manifest V3 Chrome extension with a vanilla JS/HTML/CSS popup
-- Node.js + Express backend calling the RailRadar API via axios
-- In-memory caching, no database needed for v1
-- Detects waitlisted seats and surfaces nearby confirmed-ticket stations
-
-<br/>
-
-<p align="left">
-  <a href="https://github.com/aariyan-kumar21/RailScout">
-    <img src="https://img.shields.io/badge/View_Repository-2D1B4E?style=flat-square&labelColor=1A0B2E&color=2D1B4E" alt="Repository"/>
-  </a>
+<p>
+<a href="https://railscout.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-6D28D9?style=flat-square" alt="RailScout live demo"/></a>
+<a href="https://github.com/aariyan-kumar21/RailScout"><img src="https://img.shields.io/badge/View_Repository-2D1B4E?style=flat-square" alt="RailScout repository"/></a>
 </p>
 
-</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br/>
+<h3>Ride Easy</h3>
+
+<p>A simulation that allocates cabs and autos by passenger priority, distance and seating capacity.</p>
+
+<ul>
+<li>Priority for senior citizens, and for women at night</li>
+<li>Waiting queues that update automatically</li>
+<li>Interactive map with vehicle movement and ETAs</li>
+</ul>
+
+<p><img src="https://skillicons.dev/icons?i=js,html,css,nodejs,express&theme=dark" height="32" alt="JavaScript, HTML, CSS, Node.js, Express"/></p>
+
+<p>
+<a href="https://ride-easy-7ta6.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-6D28D9?style=flat-square" alt="Ride Easy live demo"/></a>
+<a href="https://github.com/aariyan-kumar21/ride-easy"><img src="https://img.shields.io/badge/View_Repository-2D1B4E?style=flat-square" alt="Ride Easy repository"/></a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>BriefReady</h3>
+
+<p>Turns a client's message into a project brief that both the freelancer and the client have checked.</p>
+
+<ul>
+<li>Highlights what is confirmed, unclear or missing</li>
+<li>Catches wrong guesses before work starts</li>
+<li>No login needed to try it</li>
+</ul>
+
+<p><img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,vercel&theme=dark" height="32" alt="TypeScript, Next.js, React, Node.js, Vercel"/></p>
+
+<p>
+<a href="https://briefready-blackorder.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-6D28D9?style=flat-square" alt="BriefReady live demo"/></a>
+<a href="https://github.com/aariyan-kumar21/Brief-Ready"><img src="https://img.shields.io/badge/View_Repository-2D1B4E?style=flat-square" alt="BriefReady repository"/></a>
+</p>
+
+</td>
+</tr>
+</table>
