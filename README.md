@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0417,50:2D1B4E,100:432D6E&height=280&section=header&text=Aariyan%20Kumar&fontSize=60&fontColor=DDD6FE&animation=fadeIn&fontAlignY=38&desc=Pursuing%20B.Tech%20CSE%20%7C%20Aspiring%20Software%20Engineer&descAlignY=58&descSize=18&descColor=C4B5FD" width="100%"/>
+<img src="assets/header.gif" width="100%" alt="Pixel art animation: a developer asleep at a desk wakes up, looks out at the New York City skyline at night, and starts coding"/>
+
+<h1>Aariyan Kumar</h1>
 
 <a href="https://github.com/aariyan-kumar21">
   <img src="https://readme-typing-svg.demolab.com/?lines=Pursuing+B.Tech+CSE;Aspiring+Software+Engineer;Java+Developer;Full+Stack+Developer;Building+Scalable+Software;Learning+Every+Day&font=Fira+Code&center=true&width=600&height=50&duration=3000&pause=800&color=C4B5FD&vCenter=true&size=24&weight=600" alt="Typing SVG" />
