@@ -2,114 +2,20 @@
 
 <img src="assets/night-coder-doom.gif" width="100%" alt="Pixel art animation: a boy codes on two joined monitors at night, looks out at the city skyline, falls asleep on his desk, then wakes up and gets back to work"/>
 
-<h1>Aariyan Kumar</h1>
-
-<a href="https://github.com/aariyan-kumar21">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Pursuing+B.Tech+CSE;Aspiring+Software+Engineer;Java+Developer;Full+Stack+Developer;Building+Scalable+Software;Learning+Every+Day&font=Fira+Code&center=true&width=600&height=50&duration=3000&pause=800&color=C4B5FD&vCenter=true&size=24&weight=600" alt="Typing SVG" />
-</a>
-
 </div>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
-</div>
+<h3 align="center"><img src="assets/stack/title-tech-stack.svg" alt="Tech Stack"/></h3>
 
-<h2 align="center">🜲 About Me</h2>
+<p align="center">
+<img src="assets/stack/languages.svg" width="416" alt="Languages: Java, Python, JavaScript, TypeScript, C"/>
+<img src="assets/stack/frontend.svg" width="416" alt="Frontend: HTML, CSS, React, Next.js, Tailwind"/>
+<img src="assets/stack/backend.svg" width="416" alt="Backend: Node.js, Express"/>
+<img src="assets/stack/databases.svg" width="416" alt="Databases: MySQL, MongoDB"/>
+<img src="assets/stack/data.svg" width="416" alt="Data &amp; ML: Pandas, NumPy, Scikit-learn, Matplotlib"/>
+<img src="assets/stack/tools.svg" width="416" alt="Tools: Git, GitHub, Vercel, Netlify"/>
+</p>
 
-<div align="center">
-
-### Hey, I'm Aariyan 👋
-
-I'm a second-year Computer Science student from Bangalore, **obsessed with how things
-work under the hood**. I learn by building: I spot an everyday problem, make something
-that solves it, and put it online for people to use.
-
-So far that has meant helping train travelers find confirmed seats, building a dashboard
-that only counts what you actually do, and finishing two remote internships in
-**frontend development** and **data analytics**.
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🔨 Currently doing</h3>
-
-<ul>
-<li>Polishing <a href="https://github.com/aariyan-kumar21/Brief-Ready">BriefReady</a>, which catches wrong guesses before a project starts</li>
-<li>Improving <a href="https://github.com/aariyan-kumar21/Voyage">Voyage</a>, my AI productivity dashboard</li>
-<li>Looking for a <b>software engineering internship</b></li>
-</ul>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>📚 Learning</h3>
-
-<ul>
-<li>Data structures and algorithms in <b>Java</b></li>
-<li>The <b>MERN stack</b>, front to back</li>
-<li>Writing code that is still easy to read months later</li>
-</ul>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🔭 Exploring</h3>
-
-<ul>
-<li>Adding <b>AI</b> to products in ways that help</li>
-<li><b>System design</b> and how apps scale</li>
-<li>Cloud, serverless and REST APIs</li>
-</ul>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>💡 Interested in</h3>
-
-<ul>
-<li>Backend and product engineering</li>
-<li>Hackathons and turning rough ideas into live demos</li>
-<li>Formula 1, Marvel and big city skylines</li>
-</ul>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-*Work, look out at the city, fall asleep at the desk, repeat.*
-
-</div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
-</div>
-
-<h2 align="center">🜲 Tech Stack</h2>
-
-<div align="center">
-
-<h4>LANGUAGES &amp; TOOLS</h4>
-
-<img src="https://skillicons.dev/icons?i=java,py,js,ts,mysql,git,github&theme=dark" height="48" alt="Java, Python, JavaScript, TypeScript, MySQL, Git, GitHub"/>
-
-<h4>DEVELOPMENT</h4>
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,tailwind&theme=dark" height="48" alt="HTML, CSS, React, Node.js, Express, MongoDB, Tailwind CSS"/>
-
-</div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
-</div>
-
-<h2 align="center">🜲 Featured Projects</h2>
+<h3 align="center"><img src="assets/stack/title-projects.svg" alt="Projects"/></h3>
 
 <table>
 <tr>
