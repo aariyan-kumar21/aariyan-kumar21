@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/night-studio.gif" width="100%" alt="Pixel art animation: a boy in a purple hoodie asleep at his desk wakes up, looks out at the New York City skyline at night, codes on two monitors, and ships his app"/>
+<img src="assets/night-setup.gif" width="100%" alt="Pixel art animation: a boy asleep in a gaming chair at his desk wakes up, looks out at a city skyline at night, and codes on two joined monitors beside a vision board"/>
 
 <h1>Aariyan Kumar</h1>
 
