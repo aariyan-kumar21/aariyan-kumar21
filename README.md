@@ -30,3 +30,9 @@
 <a href="https://ride-easy-7ta6.onrender.com"><picture><source media="(max-width: 600px)" srcset="assets/projects/rideeasy-card-m.svg"><img src="assets/projects/rideeasy-card.svg" align="top" alt="Ride Easy: Simulates smarter cab and auto matching, with priority for those who need it."></picture></a><a href="https://ride-easy-7ta6.onrender.com"><picture><source media="(max-width: 600px)" srcset="assets/projects/rideeasy-live-m.svg"><img src="assets/projects/rideeasy-live.svg" align="top" alt="Ride Easy live site"></picture></a><a href="https://github.com/aariyan-kumar21/ride-easy"><picture><source media="(max-width: 600px)" srcset="assets/projects/rideeasy-code-m.svg"><img src="assets/projects/rideeasy-code.svg" align="top" alt="Ride Easy code on GitHub"></picture></a>
 <a href="https://briefready-blackorder.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/projects/briefready-card-m.svg"><img src="assets/projects/briefready-card.svg" align="top" alt="BriefReady: Turns a client's message into a brief that both sides agree on."></picture></a><a href="https://briefready-blackorder.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/projects/briefready-live-m.svg"><img src="assets/projects/briefready-live.svg" align="top" alt="BriefReady live site"></picture></a><a href="https://github.com/aariyan-kumar21/Brief-Ready"><picture><source media="(max-width: 600px)" srcset="assets/projects/briefready-code-m.svg"><img src="assets/projects/briefready-code.svg" align="top" alt="BriefReady code on GitHub"></picture></a>
 </p>
+
+<h3 align="center"><img src="assets/stack/title-github-stats.svg" alt="GitHub Stats"/></h3>
+
+<p align="center">
+<picture><source media="(max-width: 600px)" srcset="assets/stats/city-m.svg"><img src="assets/stats/city.svg" alt="My contributions in the last year drawn as a city at night, one building per day, next to my GitHub stats"></picture>
+</p>
