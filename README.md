@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/night-coder.gif" width="100%" alt="Pixel art animation: a boy codes on two joined monitors at night, looks out at the city skyline, falls asleep on his desk, then wakes up and gets back to work"/>
+<img src="assets/night-coder-doom.gif" width="100%" alt="Pixel art animation: a boy codes on two joined monitors at night, looks out at the city skyline, falls asleep on his desk, then wakes up and gets back to work"/>
 
 <h1>Aariyan Kumar</h1>
 
