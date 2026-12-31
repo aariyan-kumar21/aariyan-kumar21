@@ -18,12 +18,72 @@
 
 <div align="center">
 
-I am a B.Tech CSE student who enjoys building clean, reliable software and
-understanding how it works under the hood. My focus is **backend and product
-engineering**, and I am deepening my skills in **Java, Data Structures &
-Algorithms, and the MERN Stack** by building real projects.
+### Hey, I'm Aariyan 👋
 
-**Open to Software Engineering Internship opportunities.**
+I'm a second-year Computer Science student from Bangalore, **obsessed with how things
+work under the hood**. I learn by building: I spot an everyday problem, make something
+that solves it, and put it online for people to use.
+
+So far that has meant helping train travelers find confirmed seats, building a dashboard
+that only counts what you actually do, and finishing two remote internships in
+**frontend development** and **data analytics**.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔨 Currently doing</h3>
+
+<ul>
+<li>Polishing <a href="https://github.com/aariyan-kumar21/Brief-Ready">BriefReady</a>, which catches wrong guesses before a project starts</li>
+<li>Improving <a href="https://github.com/aariyan-kumar21/Voyage">Voyage</a>, my AI productivity dashboard</li>
+<li>Looking for a <b>software engineering internship</b></li>
+</ul>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📚 Learning</h3>
+
+<ul>
+<li>Data structures and algorithms in <b>Java</b></li>
+<li>The <b>MERN stack</b>, front to back</li>
+<li>Writing code that is still easy to read months later</li>
+</ul>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔭 Exploring</h3>
+
+<ul>
+<li>Adding <b>AI</b> to products in ways that help</li>
+<li><b>System design</b> and how apps scale</li>
+<li>Cloud, serverless and REST APIs</li>
+</ul>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>💡 Interested in</h3>
+
+<ul>
+<li>Backend and product engineering</li>
+<li>Hackathons and turning rough ideas into live demos</li>
+<li>Formula 1, Marvel and big city skylines</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+*Work, look out at the city, fall asleep at the desk, repeat.*
 
 </div>
 
@@ -42,22 +102,6 @@ Algorithms, and the MERN Stack** by building real projects.
 <h4>DEVELOPMENT</h4>
 
 <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,tailwind&theme=dark" height="48" alt="HTML, CSS, React, Node.js, Express, MongoDB, Tailwind CSS"/>
-
-</div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="2px" alt=""/>
-</div>
-
-<h2 align="center">🜲 Current Focus</h2>
-
-<div align="center">
-
-| 🜲 | Focus Area |
-| :---: | :--- |
-| **Learning** | Java &nbsp;•&nbsp; DSA &nbsp;•&nbsp; MERN Stack |
-| **Building** | Full Stack Applications &nbsp;•&nbsp; Portfolio Projects &nbsp;•&nbsp; Real World Projects |
-| **Exploring** | Backend &nbsp;•&nbsp; REST APIs &nbsp;•&nbsp; Cloud &nbsp;•&nbsp; System Design |
 
 </div>
 
